@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Services &amp; Pricing | Aadyant Gautam</title>
+<meta name="description" content="Interactive price calculator, full rate card for video, design, documents, essays, writing, and frontend websites, plus instant UPI QR payment. Minimum order ₹100.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f0f11'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23d71921'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav aria-label="Primary">
+  <div class="nb">
+    <a class="brand" href="index.html">Aadyant Gautam</a>
+    <div class="links">
+      <a href="index.html">Home</a>
+      <a href="work.html">Work &amp; Process</a>
+      <a class="on" href="services.html">Services &amp; Pricing</a>
+      <a href="contact.html">Contact &amp; FAQ</a>
+    </div>
+    <div class="nav-actions">
+      <button type="button" class="icon-btn" id="themebtn" aria-label="Toggle color theme" title="Switch theme">
+        <svg id="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+      <a class="pill" href="https://wa.me/918109365202?text=Hi%20Aadyant%2C%20I%20saw%20your%20website." target="_blank" rel="noopener">WhatsApp</a>
+      <button type="button" class="icon-btn menu-btn" id="menubtn" aria-label="Open menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-drawer" id="mdrawer">
+    <a href="index.html">Home</a>
+    <a href="work.html">Work &amp; Process</a>
+    <a class="on" href="services.html">Services &amp; Pricing</a>
+    <a href="contact.html">Contact &amp; FAQ</a>
+  </div>
+  <div class="prog" id="prog" aria-hidden="true"></div>
+</nav>
+
+<header class="hero compact">
+  <div class="orb o1" aria-hidden="true"></div>
+  <div class="orb o2" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="status"><i></i>Minimum Order ₹100</p>
+    <h1 class="shimmer-title">Services &amp; Prices.</h1>
+    <p class="intro">Build a custom quote below, browse the full rate card, or tap Order on any item to message me on WhatsApp with everything pre-filled.</p>
+  </div>
+</header>
+
+<div class="mq rev" aria-hidden="true">
+  <div>
+    <span>Reels ₹700</span><span>Colour Grading ₹1,000</span><span>Subtitles ₹200</span><span>Thumbnails ₹100</span><span>Posters ₹150</span><span>Logos ₹600</span><span>PPT from ₹500</span><span>Essays ₹200</span><span>Resumes ₹250</span><span>Frontend Websites from ₹4,000</span>
+    <span>Reels ₹700</span><span>Colour Grading ₹1,000</span><span>Subtitles ₹200</span><span>Thumbnails ₹100</span><span>Posters ₹150</span><span>Logos ₹600</span><span>PPT from ₹500</span><span>Essays ₹200</span><span>Resumes ₹250</span><span>Frontend Websites from ₹4,000</span>
+  </div>
+</div>
+
+<section class="alt" id="calculator">
+  <div class="wrap">
+    <h2>Instant Quote Calculator.</h2>
+    <p class="lead">Combine any services and see combo savings automatically.</p>
+    <div class="calc">
+      <div class="line">
+        <div class="nm">Reels or short videos<small>₹700 each</small></div>
+        <div class="step">
+          <button type="button" data-k="reel" data-d="-1" aria-label="Fewer reels">−</button>
+          <output id="n-reel" aria-live="polite">0</output>
+          <button type="button" data-k="reel" data-d="1" aria-label="More reels">+</button>
+        </div>
+      </div>
+      <div class="line">
+        <div class="nm">Photo edits<small>₹500 full edit each</small></div>
+        <div class="step">
+          <button type="button" data-k="photo" data-d="-1" aria-label="Fewer photo edits">−</button>
+          <output id="n-photo" aria-live="polite">0</output>
+          <button type="button" data-k="photo" data-d="1" aria-label="More photo edits">+</button>
+        </div>
+      </div>
+      <div class="line">
+        <div class="nm">Presentations (PPT)<small>₹500 – ₹900 depending on slide count</small>
+          <div class="ppt-tiers" role="group" aria-label="PPT page tier">
+            <button type="button" class="ppt-tier" data-tier="500" aria-pressed="true">1–6 pgs · ₹500</button>
+            <button type="button" class="ppt-tier" data-tier="700" aria-pressed="false">7–12 pgs · ₹700</button>
+            <button type="button" class="ppt-tier" data-tier="900" aria-pressed="false">13+ pgs · ₹900</button>
+          </div>
+        </div>
+        <div class="step">
+          <button type="button" data-k="ppt" data-d="-1" aria-label="Fewer presentations">−</button>
+          <output id="n-ppt" aria-live="polite">0</output>
+          <button type="button" data-k="ppt" data-d="1" aria-label="More presentations">+</button>
+        </div>
+      </div>
+      <div class="line">
+        <div class="nm">Frontend website<small>From ₹4,000 · Frontend only (no backend), hosting paid separately</small></div>
+        <label class="sw"><input type="checkbox" id="web" aria-label="Add a frontend website"><span></span></label>
+      </div>
+
+      <div id="complete-rate-calculator" aria-label="Complete rate card calculator"></div>
+
+      <dl id="rows" aria-live="polite"></dl>
+
+      <div class="total"><span>Estimated Total</span><b id="total">₹0</b></div>
+      <p class="save" id="save"></p>
+      <div class="stack" aria-hidden="true">
+        <i id="st-web" style="background:var(--blue)"></i>
+        <i id="st-reel" style="background:var(--accent)"></i>
+        <i id="st-ppt" style="background:var(--cyan)"></i>
+        <i id="st-photo" style="background:var(--ink)"></i>
+        <i id="st-extra" style="background:var(--purple)"></i>
+      </div>
+      <div class="legend" id="legend"></div>
+      <p class="adv" id="adv">Select items above to calculate your quote.</p>
+
+      <a class="pill primary block" id="send" href="#calculator" target="_blank" rel="noopener">Send Quote on WhatsApp</a>
+      <a class="pill ghost block" href="#pay" style="margin-top:10px">Pay Advance by UPI ↓</a>
+    </div>
+    <p class="note">Frontend website + 2 reels combo automatically applies at ₹5,000 (saves ₹400).</p>
+  </div>
+</section>
+
+<section id="rates">
+  <div class="wrap">
+    <h2>Complete Rate Card.</h2>
+    <p class="lead">Transparent fixed pricing across video, design, documents, writing, and frontend web.</p>
+    <div class="cat-wrap">
+      <h3 class="cat">Video</h3>
+      <table>
+        <tr><td>Reel or short video<small>each</small></td><td class="p">₹700</td><td class="o"><a href="https://wa.me/918109365202?text=Hi%20Aadyant%2C%20I%20want%20a%20reel" target="_blank" rel="noopener">Order</a></td></tr>
+        <tr><td>Colour grading<small>per 10 min of video</small></td><td class="p">₹1,000</td><td class="o"><a href="https://wa.me/918109365202?text=Hi%20Aadyant%2C%20I%20want%20colour%20grading" target="_blank" rel="noopener">Order</a></td></tr>
+        <tr><td>Subtitles<small>video up to 5 min</small></td><td class="p">₹200</td><td class="o"><a href="https://wa.me/918109365202?text=Hi%20Aadyant%2C%20I%20want%20subtitles" target="_blank" rel="noopener">Order</a></td></tr>
+        <tr><td>Thumbnail design<small>each</small></td><td class="p">₹100</td><td class="o"><a href="https://wa.me/918109365202?text=Hi%20Aadyant%2C%20I%20want%20a%20thumbnail" target="_blank" rel="noopener">Order</a></td></tr>
+      </table>
+
+      <h3 class="cat">Design</h3>
+      <table>
+        <tr><td>Photo edit<small>full edit, each</small></td><td class="p">₹500</td><td class="o"><a href="https://wa.me/918109365202?text=Hi%20Aadyant%2C%20I%20want%20a%20photo%20edit" target="_blank" rel="noopener">Order</a></td></tr>
+        <tr><td>Basic photo touch-up<small>each</small></td><td class="p">₹100</td><td class="o"><a href="https://wa.me/918109365202?text=Hi%20Aadyant%2C%20I%20want%20a%20photo%20touch-up" target="_blank" rel="noopener">Order</a></td></tr>
+        <tr><td>Social media post or poster<small>each</small></td><td class="p">₹150</td><td class="o"><a href="https://wa.me/918109365202?text=Hi%20Aadyant%2C%20I%20want%20a%20post%20or%20poster" target="_blank" rel="noopener">Order</a></td></tr>
+        <tr><td>Flyer or invitation card<small>each</small></td><td class="p">₹250</td><td class="o"><a href="https://wa.me/918109365202?text=Hi%20Aadyant%2C%20I%20want%20a%20flyer%20or%20invitation" target="_blank" rel="noopener">Order</a></td></tr>
+        <tr><td>Business card design<small>each</small></td><td class="p">₹250</td><td class="o"><a href="https://wa.me/918109365202?text=Hi%20Aadyant%2C%20I%20want%20a%20business%20card" target="_blank" rel="noopener">Order</a></td></tr>
+        <tr><td>Menu or price list design<small>each</small></td><td class="p">₹400</td><td class="o"><a href="https://wa.me/918109365202?text=Hi%20Aadyant%2C%20I%20want%20a%20menu%20design" target="_blank" rel="noopener">Order</a></td></tr>
+        <tr><td>Simple logo<small>each</small></td><td class="p">₹600</td><td class="o"><a href="https://wa.me/918109365202?text=Hi%20Aadyant%2C%20I%20want%20a%20logo" target="_blank" rel="noopener">Order</a></td></tr>
+      </table>
+
+      <h3 class="cat">Documents</h3>
+      <table>
+        <tr><td>Presentation (PPT), 1 to 6 pages<small>each</small></td><td class="p">₹500</td><td class="o"><a href="https://wa.me/918109365202?text=Hi%20Aadyant%2C%20I%20want%20a%20PPT%20(1-6%20pages)" target="_blank" rel="noopener">Order</a></td></tr>
+        <tr><td>Presentation (PPT), 7 to 12 pages<small>each</small></td><td class="p">₹700</td><td class="o"><a href="https://wa.me/918109365202?text=Hi%20Aadyant%2C%20I%20want%20a%20PPT%20(7-12%20pages)" target="_blank" rel="noopener">Order</a></td></tr>
+        <tr><td>Presentation (PPT), 13 or more pages<small>each</small></td><td class="p">₹900</td><td class="o"><a href="https://wa.me/918109365202?text=Hi%20Aadyant%2C%20I%20want%20a%20PPT%20(13%2B%20pages)" target="_blank" rel="noopener">Order</a></td></tr>
+        <tr><td>Resume or CV<small>each</small></td><td class="p">₹250</td><td class="o"><a href="https://wa.me/918109365202?text=Hi%20Aadyant%2C%20I%20want%20a%20resume" target="_blank" rel="noopener">Order</a></td></tr>
+        <tr><td>Cover letter<small>each</small></td><td class="p">₹150</td><td class="o"><a href="https://wa.me/918109365202?text=Hi%20Aadyant%2C%20I%20want%20a%20cover%20letter" target="_blank" rel="noopener">Order</a></td></tr>
+        <tr><td>Excel or Sheets file<small>basic, with formulas</small></td><td class="p">₹300</td><td class="o"><a href="https://wa.me/918109365202?text=Hi%20Aadyant%2C%20I%20want%20an%20Excel%20or%20Sheets%20file" target="_blank" rel="noopener">Order</a></td></tr>
+        <tr><td>Business document<small>up to 5 pages</small></td><td class="p">₹400</td><td class="o"><a href="https://wa.me/918109365202?text=Hi%20Aadyant%2C%20I%20want%20a%20business%20document" target="_blank" rel="noopener">Order</a></td></tr>
+        <tr><td>Proofreading and editing<small>per 1,000 words</small></td><td class="p">₹150</td><td class="o"><a href="https://wa.me/918109365202?text=Hi%20Aadyant%2C%20I%20want%20proofreading" target="_blank" rel="noopener">Order</a></td></tr>
+      </table>
+
+      <h3 class="cat">Writing</h3>
+      <table>
+        <tr><td>Essay writing<small>up to 500 words</small></td><td class="p">₹200</td><td class="o"><a href="https://wa.me/918109365202?text=Hi%20Aadyant%2C%20I%20want%20an%20essay%20(up%20to%20500%20words)" target="_blank" rel="noopener">Order</a></td></tr>
+      </table>
+    </div>
+    <p class="note">Need something that isn't listed? Message me for a custom quote. Minimum order ₹100.</p>
+  </div>
+</section>
+
+<section class="alt" id="pay">
+  <div class="wrap">
+    <h2>Pay by UPI.</h2>
+    <p class="lead">Orders under ₹200 are paid in full; larger orders take a 50% advance. Scan the QR or tap the button on mobile.</p>
+    <div class="paybox">
+      <label for="payamt">Amount (₹)</label>
+      <input id="payamt" type="number" inputmode="numeric" min="1" step="1" placeholder="0">
+      <div class="chips">
+        <button type="button" data-amt="100">₹100</button>
+        <button type="button" data-amt="200">₹200</button>
+        <button type="button" data-amt="350">₹350</button>
+        <button type="button" data-amt="500">₹500</button>
+        <button type="button" data-amt="1000">₹1,000</button>
+      </div>
+      <div class="qr" id="qr" hidden></div>
+      <a class="pill primary block" id="upilink" href="#pay">Open UPI App</a>
+      <div class="copy-row">
+        <button type="button" class="chipbtn" id="usequote">Use my quote advance</button>
+        <button type="button" class="chipbtn" id="copyupi">Copy UPI ID</button>
+      </div>
+      <p class="note" id="paynote">Enter an amount to generate your UPI QR.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="work.html">Work &amp; Process</a>
+      <a href="services.html">Services &amp; Pricing</a>
+      <a href="contact.html">Contact &amp; FAQ</a>
+    </div>
+    <div>© 2026 Aadyant Gautam · Bhopal, Madhya Pradesh</div>
+  </div>
+</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js" defer></script>
+</body>
+</html>
